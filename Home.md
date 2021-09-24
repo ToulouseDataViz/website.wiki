@@ -1,6 +1,6 @@
 See the website : https://tdv-site.netlify.app/
 
-https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
+Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 
 In progress : 
 - Gatsby basics
