@@ -8,13 +8,13 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 
 ## Adding pages
 - Create pages by adding them to ` src/pages` 
-   - [Markdown] mdx(https://www.gatsbyjs.com/docs/glossary/mdx/)  pages,  eg. ` test.mdx` 
-   - js pages, eg. ` index 404.js` 
+   - [Markdown mdx](https://www.gatsbyjs.com/docs/glossary/mdx/)  pages,  eg. ` test.mdx` 
+   - js pages, eg. ` index404.js` 
    - mdx+ React component, eg. ` association.mdx` 
    - mdx+ React component+data source (see below), eg.  ` offres.mdx` 
 
 - Generated pages with CreatePages
-   - Simple (https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/) allows to setup 
+   - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/)  
    - From template
    
 ## Data source 
@@ -30,6 +30,7 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
    - plugins
 
 #  Components overview
-    - About style 
+    - Example  `src/components/Button.js` 
+    - Styling
         - dual approach SCSS + punctual MUI component local style (could be rethink)
 
