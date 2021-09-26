@@ -7,30 +7,30 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 - [Gatsby basics](https://www.gatsbyjs.com/docs/)
 
 ## Adding pages
-- Create pages by adding them to ` src/pages` 
+- Create page by adding them to ` src/pages` 
    - [Markdown mdx](https://www.gatsbyjs.com/docs/glossary/mdx/)  pages,  eg. ` test.mdx` 
    - js pages, eg. ` index404.js` 
    - mdx+ React component, eg. ` association.mdx` 
    - mdx+ React component+data source (see below), eg.  ` offres.mdx` 
 
-- Generated pages with CreatePages
+- Generate page with CreatePages
    - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/)  
    - From template
    
 ## Data source 
-   -  Fetch
-        - Using CSV file for sake of simplicity
+   -  [Sourcing](https://www.gatsbyjs.com/docs/how-to/sourcing-data/)
+        - Using CSV file for sake of simplicity  eg. `src/data/membres.csv` 
         - Querying from Notion
-   - Consuming
+   - [Querying](https://www.gatsbyjs.com/docs/how-to/querying-data/)
         - GraphQL
         - hooks
-        - views (React components)
+        - views (React component)
 
 ## Node processing 
-   - plugins
+   - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/)
 
-#  Components overview
-    - Example  `src/components/Button.js` 
-    - Styling
+#  React component 
+    - Example:  `src/components/Button.js` 
+    - [Styling](https://www.gatsbyjs.com/docs/how-to/styling/)
         - dual approach SCSS + punctual MUI component local style (could be rethink)
 
