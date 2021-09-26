@@ -1,5 +1,6 @@
 # About the website
-See the website : https://tdv-site.netlify.app/
+Website : https://tdv-site.netlify.app/
+
 Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 
 # Developer resources 
@@ -9,7 +10,7 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 ## Adding pages
 - Create page by adding them to ` src/pages` 
    - [Markdown mdx](https://www.gatsbyjs.com/docs/glossary/mdx/)  pages,  eg. ` test.mdx` 
-   - js pages, eg. ` index404.js` 
+   - Javascript page, eg. ` index404.js` 
    - mdx+ React component, eg. ` association.mdx` 
    - mdx+ React component+data source (see below), eg.  ` offres.mdx` 
 
@@ -30,7 +31,7 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
    - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/)
 
 #  React component 
-    - Example:  `src/components/Button.js` 
-    - [Styling](https://www.gatsbyjs.com/docs/how-to/styling/)
+   - Example:  `src/components/Button.js` 
+   - [Styling](https://www.gatsbyjs.com/docs/how-to/styling/)
         - dual approach SCSS + punctual MUI component local style (could be rethink)
 
