@@ -7,6 +7,10 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 
 - [Gatsby basics](https://www.gatsbyjs.com/docs/)
 
+## User documention usefull for developers
+See notion for step by step documention for common action : add a user, add a sponspor, add pictures ...
+It's a good way to get an overview of the data and content folders usage.
+
 ## Data source 
    -  [Sourcing](https://www.gatsbyjs.com/docs/how-to/sourcing-data/)
         - Using CSV file for sake of simplicity  eg. `src/data/membres.csv` 
