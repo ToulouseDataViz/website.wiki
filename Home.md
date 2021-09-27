@@ -8,7 +8,7 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 - [Gatsby basics](https://www.gatsbyjs.com/docs/)
 
 ## Node processing 
-   - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/) : plugins are mainly used for pages creation
+   - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/) : plugins are mainly used for pages creation, see [current custom plugins](https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins)
 
 ## Adding pages
 - Create page by adding them to ` src/pages` 
@@ -18,7 +18,7 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
    - mdx+ React component+data source (see below), eg.  ` offres.mdx` 
 
 - Generate page with CreatePages (to be done in custom plugins)
-   - Current plugins : https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins
+   - See [current custom plugins](https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins)
    - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/) -> not recommended
    - From template
    
