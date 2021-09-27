@@ -7,15 +7,19 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 
 - [Gatsby basics](https://www.gatsbyjs.com/docs/)
 
+## Node processing 
+   - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/) : plugins are mainly used for pages creation
+
 ## Adding pages
 - Create page by adding them to ` src/pages` 
    - [Markdown mdx](https://www.gatsbyjs.com/docs/glossary/mdx/)  pages,  eg. ` test.mdx` 
-   - Javascript page, eg. ` index404.js` 
+   - Javascript page, eg. ` index404.js` -> not recommended
    - mdx+ React component, eg. ` association.mdx` 
    - mdx+ React component+data source (see below), eg.  ` offres.mdx` 
 
-- Generate page with CreatePages
-   - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/)  
+- Generate page with CreatePages (to be done in custom plugins)
+   - Current plugins : https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins
+   - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/) -> not recommended
    - From template
    
 ## Data source 
@@ -24,14 +28,10 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
         - Querying from Notion
    - [Querying](https://www.gatsbyjs.com/docs/how-to/querying-data/)
         - GraphQL
-        - hooks
-        - views (React component)
-
-## Node processing 
-   - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/)
+        - hooks -> are used to render React components (views) based on data
 
 #  React component 
    - Example:  `src/components/Button.js` 
    - [Styling](https://www.gatsbyjs.com/docs/how-to/styling/)
-        - dual approach SCSS + punctual MUI component local style (could be rethink)
+        - dual approach SCSS (them legacy) + punctual MUI component local style (could be rethink)
 
