@@ -7,6 +7,14 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 
 - [Gatsby basics](https://www.gatsbyjs.com/docs/)
 
+## Data source 
+   -  [Sourcing](https://www.gatsbyjs.com/docs/how-to/sourcing-data/)
+        - Using CSV file for sake of simplicity  eg. `src/data/membres.csv` 
+        - Querying from Notion
+   - [Querying](https://www.gatsbyjs.com/docs/how-to/querying-data/)
+        - GraphQL
+        - hooks -> are used to render React components (views) based on data
+
 ## Node processing 
    - [Plugins](https://www.gatsbyjs.com/docs/how-to/plugins-and-themes/) : plugins are mainly used for pages creation, see [current custom plugins](https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins)
 
@@ -21,14 +29,6 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
    - See [current custom plugins](https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins)
    - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/) -> not recommended
    - Create a plugin that fetch a source and build pages from template (`src/templates`)
-   
-## Data source 
-   -  [Sourcing](https://www.gatsbyjs.com/docs/how-to/sourcing-data/)
-        - Using CSV file for sake of simplicity  eg. `src/data/membres.csv` 
-        - Querying from Notion
-   - [Querying](https://www.gatsbyjs.com/docs/how-to/querying-data/)
-        - GraphQL
-        - hooks -> are used to render React components (views) based on data
 
 #  React component 
    - Example:  `src/components/Button.js` 
