@@ -20,7 +20,7 @@ Schema : https://drive.google.com/file/d/1vWjag9J_ZMAuAItaFjivXn6j2TTKLbv4/view
 - Generate page with CreatePages (to be done in custom plugins)
    - See [current custom plugins](https://github.com/ToulouseDataViz/website#data-sourcing--custom-plugins)
    - [Simple](https://www.gatsbyjs.com/docs/how-to/querying-data/using-gatsby-without-graphql/) -> not recommended
-   - From template
+   - Create a plugin that fetch a source and build pages from template (`src/templates`)
    
 ## Data source 
    -  [Sourcing](https://www.gatsbyjs.com/docs/how-to/sourcing-data/)
